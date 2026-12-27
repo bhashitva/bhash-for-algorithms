@@ -60,14 +60,19 @@
 | --- | --- | --- |
 | चित्र 3.3–3.5 · पृ. 95–98 | [गहराई-प्रथम खोज (DFS)](chapters/03.md#lesson-03-01) | [Bhash](code/03-dfs.bhash) |
 | पृ. 103–105 · §3.4 | [कोसाराजू विधि (Kosaraju’s algorithm)](chapters/03.md#lesson-03-02) | [Bhash](code/03-components.bhash) |
-| अभ्यास 3.9 · पृ. 108 | [शीर्ष की कोटि (Degree)](chapters/03.md#lesson-03-03) | [Bhash](code/03-degree.bhash) |
-| अभ्यास 3.10 · पृ. 108 | [ढेर (Stack)](chapters/03.md#lesson-03-04) | [Bhash](code/03-stack.bhash) |
-| पृ. 101 · अभ्यास 3.14 | [सांस्थितिक क्रम (Topological order)](chapters/03.md#lesson-03-05) | [Bhash](code/03-topo.bhash) |
-| अभ्यास 3.15 · पृ. 108–109 | [प्रबल संयोजकता (Strong connectivity)](chapters/03.md#lesson-03-06) | [Bhash](code/03-city.bhash) |
-| अभ्यास 3.16 · पृ. 109 | [पूर्वापेक्षा (Prerequisite)](chapters/03.md#lesson-03-07) | [Bhash](code/03-semesters.bhash) |
-| अभ्यास 3.23 · पृ. 110 | [निर्देशित अचक्रीय ग्राफ़ (DAG)](chapters/03.md#lesson-03-08) | [Bhash](code/03-paths.bhash) |
-| अभ्यास 3.28 · पृ. 111–112 | [दो पदों वाले सूत्र का हल](chapters/03.md#lesson-03-09) | [Bhash](code/03-sat.bhash) |
-| अभ्यास 3.31(g–h) · पृ. 112–113 | [न्यूनतम पहुँच (Low-link)](chapters/03.md#lesson-03-10) | [Bhash](code/03-low.bhash) |
+| अभ्यास 3.8 · पृ. 108 | [अवस्था ग्राफ़ (State graph)](chapters/03.md#lesson-03-03) | [Bhash](code/03-water.bhash) |
+| अभ्यास 3.9 · पृ. 108 | [शीर्ष की कोटि (Degree)](chapters/03.md#lesson-03-04) | [Bhash](code/03-degree.bhash) |
+| अभ्यास 3.10 · पृ. 108 | [ढेर (Stack)](chapters/03.md#lesson-03-05) | [Bhash](code/03-stack.bhash) |
+| अभ्यास 3.11 · पृ. 108 | [किसी धार से गुज़रता चक्र](chapters/03.md#lesson-03-06) | [Bhash](code/03-edge.bhash) |
+| पृ. 101 · अभ्यास 3.14 | [सांस्थितिक क्रम (Topological order)](chapters/03.md#lesson-03-07) | [Bhash](code/03-topo.bhash) |
+| अभ्यास 3.15 · पृ. 108–109 | [प्रबल संयोजकता (Strong connectivity)](chapters/03.md#lesson-03-08) | [Bhash](code/03-city.bhash) |
+| अभ्यास 3.16 · पृ. 109 | [पूर्वापेक्षा (Prerequisite)](chapters/03.md#lesson-03-09) | [Bhash](code/03-semesters.bhash) |
+| अभ्यास 3.18–3.20 · पृ. 109 | [पूर्वज (Ancestor)](chapters/03.md#lesson-03-10) | [Bhash](code/03-tree.bhash) |
+| अभ्यास 3.22 · पृ. 110 | [सभी शीर्षों तक पहुँचने वाला स्रोत](chapters/03.md#lesson-03-11) | [Bhash](code/03-universal.bhash) |
+| अभ्यास 3.23 · पृ. 110 | [निर्देशित अचक्रीय ग्राफ़ (DAG)](chapters/03.md#lesson-03-12) | [Bhash](code/03-paths.bhash) |
+| अभ्यास 3.24 · पृ. 110 | [अचक्रीय ग्राफ़ का हैमिल्टन पथ](chapters/03.md#lesson-03-13) | [Bhash](code/03-dagpath.bhash) |
+| अभ्यास 3.28 · पृ. 111–112 | [दो पदों वाले सूत्र का हल](chapters/03.md#lesson-03-14) | [Bhash](code/03-sat.bhash) |
+| अभ्यास 3.31(g–h) · पृ. 112–113 | [न्यूनतम पहुँच (Low-link)](chapters/03.md#lesson-03-15) | [Bhash](code/03-low.bhash) |
 
 ## अध्याय ४ · ग्राफ़ में रास्ते
 
@@ -80,6 +85,7 @@
 | चित्र 4.16 · पृ. 135 और अभ्यास 4.16 | [न्यूनतम हीप (Min-heap)](chapters/04.md#lesson-04-05) | [Bhash](code/04-heap.bhash) |
 | अभ्यास 4.15 और 4.18 · पृ. 133–136 | [एकमात्र सबसे छोटा पथ और धारों की संख्या](chapters/04.md#lesson-04-06) | [Bhash](code/04-unique.bhash) |
 | अभ्यास 4.17(a–b) · पृ. 136 | [बाल्टी कतार (Bucket queue)](chapters/04.md#lesson-04-07) | [Bhash](code/04-buckets.bhash) |
+| अभ्यास 4.19 · पृ. 137 | [शीर्ष लागत (Vertex cost)](chapters/04.md#lesson-04-08) | [Bhash](code/04-vertices.bhash) |
 
 ## अध्याय ५ · लोभी एल्गोरिदम
 
@@ -109,10 +115,16 @@
 | पृ. 189–190 · §6.7 | [स्वतंत्र समुच्चय (Independent set)](chapters/06.md#lesson-06-08) | [Bhash](code/06-tree.bhash) |
 | अभ्यास 6.1 · पृ. 191 | [अधिकतम खंड योग (Maximum subarray sum)](chapters/06.md#lesson-06-09) | [Bhash](code/06-sum.bhash) |
 | अभ्यास 6.2 · पृ. 191–192 | [होटलों का सर्वोत्तम क्रम](chapters/06.md#lesson-06-10) | [Bhash](code/06-hotels.bhash) |
-| अभ्यास 6.7 · पृ. 193 | [पलटनीय उपक्रम (Palindromic subsequence)](chapters/06.md#lesson-06-11) | [Bhash](code/06-palindrome.bhash) |
-| अभ्यास 6.8 और 6.11 · पृ. 193 | [साझा उपस्ट्रिंग (Common substring)](chapters/06.md#lesson-06-12) | [Bhash](code/06-common.bhash) |
-| अभ्यास 6.17–6.19 और 6.22 · पृ. 194–196 | [न्यूनतम सिक्का संख्या (Minimum coin count)](chapters/06.md#lesson-06-13) | [Bhash](code/06-change.bhash) |
-| अभ्यास 6.24(b–c) · पृ. 197 | [विभाजन और विजय (Divide and conquer)](chapters/06.md#lesson-06-14) | [Bhash](code/06-path.bhash) |
+| अभ्यास 6.4 · पृ. 192 | [शब्द विभाजन (Word segmentation)](chapters/06.md#lesson-06-11) | [Bhash](code/06-words.bhash) |
+| अभ्यास 6.7 · पृ. 193 | [पलटनीय उपक्रम (Palindromic subsequence)](chapters/06.md#lesson-06-12) | [Bhash](code/06-palindrome.bhash) |
+| अभ्यास 6.8 और 6.11 · पृ. 193 | [साझा उपस्ट्रिंग (Common substring)](chapters/06.md#lesson-06-13) | [Bhash](code/06-common.bhash) |
+| अभ्यास 6.9 · पृ. 193 | [अंतराल गतिशील प्रोग्रामिंग (Interval dynamic programming)](chapters/06.md#lesson-06-14) | [Bhash](code/06-cuts.bhash) |
+| अभ्यास 6.10 · पृ. 193 | [स्वतंत्र घटनाओं (Independent events)](chapters/06.md#lesson-06-15) | [Bhash](code/06-heads.bhash) |
+| अभ्यास 6.15 · पृ. 194 | [सीमा अवस्था (Boundary state)](chapters/06.md#lesson-06-16) | [Bhash](code/06-game.bhash) |
+| अभ्यास 6.17–6.19 और 6.22 · पृ. 194–196 | [न्यूनतम सिक्का संख्या (Minimum coin count)](chapters/06.md#lesson-06-17) | [Bhash](code/06-change.bhash) |
+| अभ्यास 6.21 · पृ. 196 | [शीर्ष आवरण (Vertex cover)](chapters/06.md#lesson-06-18) | [Bhash](code/06-vertex.bhash) |
+| अभ्यास 6.24(b–c) · पृ. 197 | [विभाजन और विजय (Divide and conquer)](chapters/06.md#lesson-06-19) | [Bhash](code/06-path.bhash) |
+| अभ्यास 6.25 · पृ. 197 | [तीन समूहों में विभाजन (Three-way partition)](chapters/06.md#lesson-06-20) | [Bhash](code/06-partition.bhash) |
 
 ## अध्याय ७ · रेखीय प्रोग्रामिंग और रूपांतरण
 
@@ -142,13 +154,15 @@
 | पृ. 291–292 · §9.2 | [शीर्ष आवरण (Vertex cover)](chapters/09.md#lesson-09-03) | [Bhash](code/09-vertex.bhash) |
 | पृ. 293 · §9.2 | [दूरतम-प्रथम क्रम (Farthest-first traversal)](chapters/09.md#lesson-09-04) | [Bhash](code/09-center.bhash) |
 | पृ. 294–295 · §9.2.3 | [त्रिभुज असमानता (Triangle inequality)](chapters/09.md#lesson-09-05) | [Bhash](code/09-metric.bhash) |
-| पृ. 305–306 · चित्र 9.11 | [अनुकृत तापानुशीतन (Simulated annealing)](chapters/09.md#lesson-09-06) | [Bhash](code/09-anneal.bhash) |
-| अभ्यास 9.2 · पृ. 306 | [हैमिल्टन पथ (Hamiltonian path)](chapters/09.md#lesson-09-07) | [Bhash](code/09-path.bhash) |
-| अभ्यास 9.3 · पृ. 306 | [शाखा और सीमा (Branch and bound)](chapters/09.md#lesson-09-08) | [Bhash](code/09-cover.bhash) |
-| अभ्यास 9.4 · पृ. 306 | [सीमित कोटि में स्वतंत्र समुच्चय](chapters/09.md#lesson-09-09) | [Bhash](code/09-independent.bhash) |
-| अभ्यास 9.5(c) · पृ. 307 | [वृक्ष की धारों की अदला-बदली](chapters/09.md#lesson-09-10) | [Bhash](code/09-exchange.bhash) |
-| अभ्यास 9.8(b–c) · पृ. 308 | [अधिकतम संतुष्टता (MAX SAT)](chapters/09.md#lesson-09-11) | [Bhash](code/09-maxsat.bhash) |
-| अभ्यास 9.9 · पृ. 308 | [स्थानीय खोज (Local search)](chapters/09.md#lesson-09-12) | [Bhash](code/09-cut.bhash) |
+| पृ. 297–298 · §9.3.1 | [यात्रा के दो किनारे बदलना](chapters/09.md#lesson-09-06) | [Bhash](code/09-opt.bhash) |
+| पृ. 301–302 · §9.3.2 | [संतुलित विभाजन (Balanced partition)](chapters/09.md#lesson-09-07) | [Bhash](code/09-balanced.bhash) |
+| पृ. 305–306 · चित्र 9.11 | [अनुकृत तापानुशीतन (Simulated annealing)](chapters/09.md#lesson-09-08) | [Bhash](code/09-anneal.bhash) |
+| अभ्यास 9.2 · पृ. 306 | [हैमिल्टन पथ (Hamiltonian path)](chapters/09.md#lesson-09-09) | [Bhash](code/09-path.bhash) |
+| अभ्यास 9.3 · पृ. 306 | [शाखा और सीमा (Branch and bound)](chapters/09.md#lesson-09-10) | [Bhash](code/09-cover.bhash) |
+| अभ्यास 9.4 · पृ. 306 | [सीमित कोटि में स्वतंत्र समुच्चय](chapters/09.md#lesson-09-11) | [Bhash](code/09-independent.bhash) |
+| अभ्यास 9.5(c) · पृ. 307 | [वृक्ष की धारों की अदला-बदली](chapters/09.md#lesson-09-12) | [Bhash](code/09-exchange.bhash) |
+| अभ्यास 9.8(b–c) · पृ. 308 | [अधिकतम संतुष्टता (MAX SAT)](chapters/09.md#lesson-09-13) | [Bhash](code/09-maxsat.bhash) |
+| अभ्यास 9.9 · पृ. 308 | [स्थानीय खोज (Local search)](chapters/09.md#lesson-09-14) | [Bhash](code/09-cut.bhash) |
 
 ## अध्याय १० · क्वांटम एल्गोरिदम
 
