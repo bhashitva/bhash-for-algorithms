@@ -190,6 +190,38 @@
 | अभ्यास 7.24(c–d) · पृ. 243–244 | [द्विभागी मिलान (Bipartite matching)](chapters/07.md#lesson-07-10) | [Bhash](code/07-match.bhash) |
 | अभ्यास 7.31(b) · पृ. 245–246 | [अधिकतम अवरोध क्षमता (Widest path)](chapters/07.md#lesson-07-11) | [Bhash](code/07-wide.bhash) |
 
+### रेखीय मॉडल और उनके समाधान
+
+| मूल संदर्भ | अवधारणा | समाधान |
+| --- | --- | --- |
+| अभ्यास 7.18(c) · पृ. 242 | [निचली सीमा (Lower bound)](chapters/07-models.md#model-7-18-c) | [Bhash](code/07-models/flow.bhash) |
+| अभ्यास 7.18(d) · पृ. 242 | [हानि गुणांक (Loss coefficient)](chapters/07-models.md#model-7-18-d) | [Bhash](code/07-models/flow.bhash) |
+| अभ्यास 7.20 · पृ. 243 | [बहुवस्तु प्रवाह (Multicommodity flow)](chapters/07-models.md#model-7-20) | [Bhash](code/07-models/flow.bhash) |
+| अभ्यास 7.2 · पृ. 239 | [परिवहन मॉडल (Transportation model)](chapters/07-models.md#model-7-2) | [Bhash](code/07-models/planning.bhash) |
+| अभ्यास 7.3 · पृ. 239 | [संसाधन आवंटन (Resource allocation)](chapters/07-models.md#model-7-3) | [Bhash](code/07-models/planning.bhash) |
+| अभ्यास 7.4 · पृ. 239 | [व्यवहार्य क्षेत्र (Feasible region)](chapters/07-models.md#model-7-4) | [Bhash](code/07-models/planning.bhash) |
+| अभ्यास 7.5 · पृ. 239–240 | [इकाई लाभ (Unit profit)](chapters/07-models.md#model-7-5) | [Bhash](code/07-models/planning.bhash) |
+| अभ्यास 7.8 · पृ. 240 | [अधिकतम निरपेक्ष त्रुटि (Minimax error)](chapters/07-models.md#model-7-8) | [Bhash](code/07-models/planning.bhash) |
+| अभ्यास 7.16 · पृ. 241–242 | [आहार मॉडल (Diet model)](chapters/07-models.md#model-7-16) | [Bhash](code/07-models/planning.bhash) |
+| अभ्यास 7.11 · पृ. 240 | [द्वैत (Duality)](chapters/07-models.md#model-7-11) | [Bhash](code/07-models/dual.bhash) |
+| अभ्यास 7.12 · पृ. 241 | [ऊपरी सीमा (Upper bound)](chapters/07-models.md#model-7-12) | [Bhash](code/07-models/dual.bhash) |
+| अभ्यास 7.13 · पृ. 241 | [मिश्रित रणनीति (Mixed strategy)](chapters/07-models.md#model-7-13) | [Bhash](code/07-models/games.bhash) |
+| अभ्यास 7.14 · पृ. 241 | [शून्य-योग खेल (Zero-sum game)](chapters/07-models.md#model-7-14) | [Bhash](code/07-models/games.bhash) |
+| अभ्यास 7.15 · पृ. 241 | [न्यूनतम-अधिकतम सिद्धांत (Minimax theorem)](chapters/07-models.md#model-7-15) | [Bhash](code/07-models/games.bhash) |
+| अभ्यास 7.10 · पृ. 240 | [अधिकतम प्रवाह और न्यूनतम कट (Max-flow min-cut)](chapters/07-models.md#model-7-10) | [Bhash](code/07-models/network.bhash) |
+| अभ्यास 7.17 · पृ. 242 | [अवशिष्ट ग्राफ़ (Residual graph)](chapters/07-models.md#model-7-17) | [Bhash](code/07-models/network.bhash) |
+| अभ्यास 7.25 · पृ. 244 | [कट विभव (Cut potential)](chapters/07-models.md#model-7-25) | [Bhash](code/07-models/dual.bhash) |
+| अभ्यास 7.26 · पृ. 244–245 | [ढील (Slack)](chapters/07-models.md#model-7-26) | [Bhash](code/07-models/dual.bhash) |
+| अभ्यास 7.27 · पृ. 245 | [पूर्णांक रेखीय प्रोग्राम (Integer linear program)](chapters/07-models.md#model-7-27) | [Bhash](code/07-models/dual.bhash) |
+| अभ्यास 7.28 · पृ. 245 | [एकक प्रवाह (Unit flow)](chapters/07-models.md#model-7-28) | [Bhash](code/07-models/dual.bhash) |
+| अभ्यास 7.29 · पृ. 245 | [शून्य–एक मॉडल (Binary model)](chapters/07-models.md#model-7-29) | [Bhash](code/07-models/dual.bhash) |
+| §7.1.1 · पृ. 202–205 | [उत्पादन नियोजन (Production planning)](chapters/07-models.md#model-7-1-1) | [Bhash](code/07-models/examples.bhash) |
+| §7.1.2 · पृ. 206–207 | [भंडार संतुलन (Inventory balance)](chapters/07-models.md#model-7-1-2) | [Bhash](code/07-models/examples.bhash) |
+| §7.1.3 · पृ. 207–208 | [मार्ग आधारित मॉडल (Path-based model)](chapters/07-models.md#model-7-1-3) | [Bhash](code/07-models/examples.bhash) |
+| अभ्यास 7.1 · पृ. 239 | [व्यवहार्य क्षेत्र (Feasible region)](chapters/07-models.md#model-7-1) | [Bhash](code/07-models/planning.bhash) |
+| अभ्यास 7.6–7.7 · पृ. 240 | [असीम व्यवहार्य क्षेत्र (Unbounded feasible region)](chapters/07-models.md#model-7-6-7-7) | [Bhash](code/07-models/examples.bhash) |
+| अभ्यास 7.9 · पृ. 240 | [द्विघात प्रोग्राम (Quadratic program)](chapters/07-models.md#model-7-9) | [Bhash](code/07-models/examples.bhash) |
+
 ## अध्याय ८ · एनपी-पूर्ण समस्याएँ
 
 | मूल संदर्भ | अवधारणा | समाधान |
